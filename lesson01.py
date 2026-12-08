@@ -11,4 +11,4 @@ request={
 }
 
 response=summrize(request["text"])
-print(json.dump(response,ensure_ascii=False,indent=2))
+print(json.dumps(response, ensure_ascii=False, indent=2))
